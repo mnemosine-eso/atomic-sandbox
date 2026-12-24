@@ -1,0 +1,28 @@
+Evaluated alpha-particle energies (ENSDF), as served by the IAEA Nuclear Data Section
+===================================================================================
+
+SOURCE
+  Evaluated Nuclear Structure Data File (ENSDF), maintained by the National Nuclear Data Center (Brookhaven National Laboratory) with the international network of nuclear-structure evaluators;
+  dataset DOI https://doi.org/10.18139/nndc.ensdf/1845010. Each value carries the cut-off date and the authors of the evaluation it comes from (listed in src/alfas-datos.js).
+  Served by: International Atomic Energy Agency (IAEA), Nuclear Data Section, Livechart Data Download API, https://nds.iaea.org/relnsd/v1/data
+  (guide: https://nds.iaea.org/relnsd/vcharthtml/api_v0_guide.html; the guide mentions an April 2022 snapshot of ENSDF, but the lines returned carry evaluation cut-off dates up to 2024).
+  Queried on 2026-12-04, one small query per nucleus (fields=decay_rads, rad_types=a); the responses were read in memory and were not stored.
+
+HOW TO CITE
+  The ENSDF maintainers ask that, when data from more than 10 nuclides are used, the database itself is cited with the date it was consulted (https://www.nndc.bnl.gov/ensdf/citations.pdf, read on 2026-12-04):
+  "From ENSDF database as of December 4, 2026 (consulted through the IAEA Nuclear Data Section Livechart API). Version available at http://www.nndc.bnl.gov/ensarchivals/"
+
+TERMS OF USE
+  https://nucleus.iaea.org/Pages/Others/Terms-Of-Use.aspx (read on 2026-12-04; the same text is published at https://www.iaea.org/about/terms-of-use).
+  In short, as we understand them: IAEA content and data may be adapted and copied for private study, research and teaching and for use in commercial and non-commercial products or services,
+  provided that the IAEA is acknowledged as the source and that IAEA endorsement of the user's views, products or services is not stated or implied; the data of IAEA databases are provided
+  free of charge for educational and informational use; databases may contain data submitted by third parties; specific restrictions may apply to specific materials; and the IAEA provides the
+  material "as is", without warranty of accuracy or completeness. These are the IAEA's terms of use, not an open license such as Creative Commons.
+
+ACKNOWLEDGEMENT
+  The data are from the IAEA Nuclear Data Section (Livechart of Nuclides), which serves the Evaluated Nuclear Structure Data File (ENSDF). This application is not endorsed by the IAEA.
+
+NOTICE OF CHANGES
+  On 2026-12-04 a SUBSET was extracted for src/alfas-datos.js: of 32 nuclei queried (a closed list chosen by the author of this application, not a random sample), only the alpha line from the ground state of the
+  nucleus to the ground state of the daughter (energy and its uncertainty in keV, intensity when given, evaluation cut-off date and evaluation authors), with the numbers exactly as they appear in the response
+  (authors: only double spaces and a trailing "and" removed). 25 nuclei have such a line; 7 do not and are listed apart. No other column of the response is kept.

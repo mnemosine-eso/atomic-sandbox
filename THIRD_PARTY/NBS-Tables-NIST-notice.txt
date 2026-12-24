@@ -1,0 +1,30 @@
+The NBS Tables of Chemical Thermodynamic Properties, digitized by NIST
+=====================================================================
+
+SOURCE
+  D. D. Wagman, W. H. Evans, V. B. Parker, R. H. Schumm, I. Halow, S. M. Bailey, K. L. Churney and R. L. Nuttall, "The NBS tables of chemical thermodynamic properties.
+  Selected values for inorganic and C1 and C2 organic substances in SI units", J. Phys. Chem. Ref. Data 11, Supplement 2 (1982);
+  erratum: J. Phys. Chem. Ref. Data 18(4), 1807-1812 (1989), https://doi.org/10.1063/1.555845.
+  Digitized by J. J. Reed, "Digitizing 'The NBS Tables of Chemical Thermodynamic Properties: Selected Values for Inorganic and C1 and C2 Organic Substances in SI Units'",
+  J. Res. Natl. Inst. Stand. Technol. 125, 125007 (2020), https://doi.org/10.6028/jres.125.007.
+  Data: National Institute of Standards and Technology, NIST Public Data Repository, https://doi.org/10.18434/M32124 (record mds2-2124, version 1.0.0),
+  file NBS_Tables_with_ErratumValues.csv (767554 bytes, SHA-256 cb8a8b8b94a287e6e8c82eed8bad2cf9b611d574d1cfd95c8528d318dfef4b44).
+  License: https://www.nist.gov/open/license (section "Fair Use of Other NIST Data/Works").
+
+ACKNOWLEDGEMENT
+  The data are the work of the National Institute of Standards and Technology (NIST) and of its predecessor, the National Bureau of Standards (NBS).
+
+NOTICE OF CHANGES (required by the license for modified works)
+  On 2026-12-04 the file was read in memory (it was not stored) and a SUBSET was extracted for src/termo-datos.js: for 210 substances used by this application, the formula, the standard state
+  and the standard enthalpy of formation at 298.15 K and 1 bar (kJ/mol), with the numbers exactly as they appear in the file (none was changed or rounded); for the molecules, also the enthalpy of formation of the gas;
+  for the halides used in the Born-Haber cycle and for the 35 gaseous atoms, also the value at 0 K; and, for each element, the reference substance whose enthalpy of formation is zero (33 elements).
+  Formulas were written as the application writes them (without the HTML markup of the file), and the standard state is the one with the lowest Gibbs energy of formation in the file
+  (or, where those values are missing, the state given by the application's table of compounds or, failing that, the first one available in the order crystal, liquid, gas). No other column of the file (Gibbs energy, entropy, heat capacity) is kept.
+  Substances of the application's exclusion list, actinides and the reference forms of fluorine and phosphorus were left out on purpose (safety rule of the project).
+  The tables give no uncertainties.
+
+NIST STATEMENT (copied from the license page; the license asks for it with every distribution of the data)
+
+  This data/work was created by employees of the National Institute of Standards and Technology (NIST), an agency of the Federal Government. Pursuant to title 17 United States Code Section 105, works of NIST employees are not subject to copyright protection in the United States.  This data/work may be subject to foreign copyright.
+
+  The data/work is provided by NIST as a public service and is expressly provided “AS IS.” NIST MAKES NO WARRANTY OF ANY KIND, EXPRESS, IMPLIED OR STATUTORY, INCLUDING, WITHOUT LIMITATION, THE IMPLIED WARRANTY OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT AND DATA ACCURACY. NIST does not warrant or make any representations regarding the use of the data or the results thereof, including but not limited to the correctness, accuracy, reliability or usefulness of the data. NIST SHALL NOT BE LIABLE AND YOU HEREBY RELEASE NIST FROM LIABILITY FOR ANY INDIRECT, CONSEQUENTIAL, SPECIAL, OR INCIDENTAL DAMAGES (INCLUDING DAMAGES FOR LOSS OF BUSINESS PROFITS, BUSINESS INTERRUPTION, LOSS OF BUSINESS INFORMATION, AND THE LIKE), WHETHER ARISING IN TORT, CONTRACT, OR OTHERWISE, ARISING FROM OR RELATING TO THE DATA (OR THE USE OF OR INABILITY TO USE THIS DATA), EVEN IF NIST HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
